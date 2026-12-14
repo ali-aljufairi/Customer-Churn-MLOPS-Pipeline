@@ -87,6 +87,6 @@ One small public sample dataset and one fixed split do not establish robustness,
 
 Live demo: https://customer-churn.aljufairi.org
 
-This application source branch is based on exact deployed commit 1e2c19014d4bb37afe45abb7af24b83a19807c39; the default branch currently contains the older notebook only. Do not replace notebook history or claim source parity from main.
+The [original notebook](preprocessing.ipynb), [training pipeline](app/model.py), and [API](app/api.py) are available on the default branch. Check the deployed image revision before comparing live predictions with a local build.
 
 Only the `/` landing page sends a privacy-minimized pageview to metrics.aljufairi.org. Form values, predictions, API paths, queries and fragments are not collected. No cookies/storage/replay. Designer icons are served under /static/.
