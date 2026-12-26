@@ -31,7 +31,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: api
-          image: docker.io/library/analytics-churn:80d9f60
+          image: docker.io/library/analytics-churn:6472ff1
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
